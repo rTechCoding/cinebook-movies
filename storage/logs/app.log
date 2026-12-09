@@ -1,0 +1,2 @@
+[2026-12-09T11:13:27+00:00] SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: watchlists.priority in C:\Users\91821\.gemini\antigravity\scratch\all_rahat_project\UI-UX Degine\movies book app\src\Services\LibraryService.php:177
+[2026-12-09T11:14:09+00:00] SQLSTATE[HY000]: General error: 1 near "INTO": syntax error in C:\Users\91821\.gemini\antigravity\scratch\all_rahat_project\UI-UX Degine\movies book app\src\Services\LibraryService.php:414
