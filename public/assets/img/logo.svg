@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cbGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="cbInner" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B1020" stroke="url(#cbGrad)" stroke-width="2.5"/>
+  <rect x="9" y="9" width="46" height="46" rx="12" fill="url(#cbInner)"/>
+  <!-- Open Book + Film Play Fusion -->
+  <path d="M16 22C16 20.3431 17.3431 19 19 19H29C30.6569 19 32 20.3431 32 22V44C32 42.3431 30.6569 41 29 41H19C17.3431 41 16 42.3431 16 44V22Z" stroke="#E2E8F0" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M48 22C48 20.3431 46.6569 19 45 19H35C33.3431 19 32 20.3431 32 22V44C32 42.3431 33.3431 41 35 41H45C46.6569 41 48 42.3431 48 44V22Z" stroke="#E2E8F0" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M28 26.5L38.5 32L28 37.5V26.5Z" fill="url(#cbGrad)"/>
+</svg>
