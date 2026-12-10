@@ -1,6 +1,7 @@
 /**
  * CineBook Reusable UI Components & Interactive Actions
  */
+
 import { Api, routeUrl } from './api.js';
 import { State, isFavorite, isWatchlisted, isInReadingList, notifyStateChange } from './state.js';
 
