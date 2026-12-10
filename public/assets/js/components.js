@@ -4,7 +4,7 @@
 
 import { Api, routeUrl } from './api.js';
 import { State, isFavorite, isWatchlisted, isInReadingList, notifyStateChange } from './state.js';
-
+ 
 export function esc(str) {
   if (str === null || str === undefined) return '';
   return String(str)
