@@ -1,6 +1,7 @@
 /**
  * CineBook REST API Client
  */
+
 const cfg = window.__CINEBOOK_CONFIG__ || { basePath: '', csrfToken: '' };
 
 export const BASE_PATH = cfg.basePath || '';
