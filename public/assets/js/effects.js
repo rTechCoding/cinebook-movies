@@ -7,7 +7,7 @@
  */
 
 import { State } from './state.js';
-
+ 
 let threeInitialized = false;
 let animFrameId = null;
 
