@@ -58,7 +58,7 @@ $assetBase = $baseAttr . '/assets';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= $siteName ?> — Movies, Books &amp; Smart 5D Discovery</title>
+  <title><?= $siteName ?> — Movies, Books &amp; Smart 5D Discovery </title>
   <meta name="description" content="CineBook combines real-time movie discovery, an online book discovery library, and smart universal search in a 5D cinematic experience.">
   <meta name="theme-color" content="#f2f5fc">
   <link rel="icon" type="image/svg+xml" href="<?= $assetBase ?>/img/logo.svg">
