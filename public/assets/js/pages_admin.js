@@ -6,7 +6,7 @@ import { State } from './state.js';
 import { esc, showToast, renderSkeletonGrid } from './components.js';
 
 const mainEl = () => document.getElementById('app-main');
-
+ 
 export async function renderAdminPage({ query }) {
   const root = mainEl();
   if (!State.user || !['admin', 'moderator'].includes(State.user.role)) {
