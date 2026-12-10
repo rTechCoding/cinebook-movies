@@ -1,6 +1,7 @@
 /**
  * CineBook Application Entrypoint
  */
+
 import { Api, routeUrl, setCsrfToken } from './api.js';
 import { State, applyTheme, bootstrapApp, hydrateLibraryIndex, notifyStateChange, subscribe } from './state.js';
 import { init5DBackground, initSpotlightCursor } from './effects.js';
