@@ -1,7 +1,6 @@
 /* ============================================================================
    CineBook Main Stylesheet — Glassmorphism, 5D Depth & Responsive Layout
    ============================================================================ */
-
 *, *::before, *::after {
   box-sizing: border-box;
 }
