@@ -46,7 +46,7 @@ export async function apiFetch(endpoint, options = {}) {
     const str = qs.toString();
     if (str) url += (url.includes('?') ? '&' : '?') + str;
   }
-
+ 
   const cacheable = method === 'GET' && !endpoint.startsWith('/bootstrap') && !endpoint.startsWith('/library') && !endpoint.startsWith('/admin');
   if (cacheable && getCache.has(url)) {
     const hit = getCache.get(url);
