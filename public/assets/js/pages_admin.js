@@ -1,6 +1,7 @@
 /**
  * CineBook Role-Protected Admin Dashboard
  */
+
 import { Api, routeUrl } from './api.js';
 import { State } from './state.js';
 import { esc, showToast, renderSkeletonGrid } from './components.js';
