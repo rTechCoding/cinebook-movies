@@ -2,6 +2,7 @@
  * CineBook Core Discovery Pages:
  * Home, Movies, Movie Details, Books, Book Details, Search, Explore, Trending
  */
+
 import { Api, routeUrl } from './api.js';
 import { State, isFavorite, isWatchlisted, isInReadingList, isWatched, isCompletedBook, notifyStateChange } from './state.js';
 import {
