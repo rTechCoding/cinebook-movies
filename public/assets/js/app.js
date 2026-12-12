@@ -123,14 +123,14 @@ function renderHeaderUserUI() {
       </div>
     </div>
   `;
-
+ 
   const menuBtn = document.getElementById('user-menu-btn');
   const menuDrop = document.getElementById('user-menu-dropdown');
   menuBtn?.addEventListener('click', (e) => {
     e.stopPropagation();
     menuDrop.classList.toggle('hidden');
     notifPanel?.classList.add('hidden');
-  });
+  }); 
 
   menuDrop?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => menuDrop.classList.add('hidden')));
 
