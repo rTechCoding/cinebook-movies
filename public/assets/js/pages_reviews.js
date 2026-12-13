@@ -1,6 +1,6 @@
 /**
  * CineBook Community Reviews & 1-10 Rating Widget
- */
+ */ 
 
 import { Api, routeUrl } from './api.js';
 import { State } from './state.js';
