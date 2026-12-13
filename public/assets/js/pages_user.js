@@ -1,6 +1,7 @@
 /**
  * CineBook User Library, Profile, Settings, Auth & Static Pages
  */
+
 import { Api, routeUrl } from './api.js';
 import { State, applyTheme, applyReducedMotion, hydrateLibraryIndex, notifyStateChange } from './state.js';
 import { esc, showToast, renderMovieCard, renderBookCard, bindCardInteractions, renderSkeletonGrid } from './components.js';
